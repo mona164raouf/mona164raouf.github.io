@@ -34,8 +34,10 @@ p{margin:0}
 
 /* top bar */
 .top{position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--bg) 86%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
-.top-inner{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:60px}
-.logo{font-weight:600;font-size:1.05rem;text-decoration:none;color:var(--ink);white-space:nowrap;flex:none}
+.top-inner{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:68px}
+.logo{font-weight:600;font-size:1.05rem;text-decoration:none;color:var(--ink);white-space:nowrap;flex:none;display:inline-flex;align-items:center;gap:10px}
+.logo-mark{width:40px;height:40px;flex:none;display:block}
+.wordmark{font-family:'Cormorant Garamond',Georgia,'Times New Roman',serif;font-weight:500;font-size:1.55rem;line-height:1;letter-spacing:.01em}
 .nav{display:flex;gap:16px;overflow-x:auto;scrollbar-width:none;-ms-overflow-style:none;min-width:0;flex:1;justify-content:flex-end;
   -webkit-mask-image:linear-gradient(to left,#000 calc(100% - 18px),transparent);
   mask-image:linear-gradient(to left,#000 calc(100% - 18px),transparent)}
@@ -46,7 +48,8 @@ p{margin:0}
 /* hero */
 .hero{padding-block:64px 40px}
 .kicker{color:var(--ink2);font-size:.95rem}
-.hero h1{font-size:clamp(2.6rem,11vw,5rem);margin-block:12px 18px;line-height:1.05}
+.hero h1{font-size:clamp(3rem,10.5vw,5.4rem);margin-block:10px 16px;line-height:1.02}
+.hero-name{font-family:'Cormorant Garamond',Georgia,'Times New Roman',serif;font-weight:500;letter-spacing:.005em;text-align:right}
 .lede{max-width:38em;color:var(--ink2);font-size:1.02rem;line-height:1.85}
 .stats{display:flex;flex-wrap:wrap;gap:0;list-style:none;margin:36px 0 0;padding:0;border-top:1px solid var(--gold-soft);border-bottom:1px solid var(--gold-soft)}
 .stats li{display:flex;align-items:baseline;gap:8px;padding:16px 0;padding-inline-end:28px;margin-inline-end:28px;border-inline-end:1px solid var(--line)}
@@ -132,8 +135,12 @@ p{margin:0}
 /* compact two-row header on small phones */
 @media (max-width:559px){
   .top-inner{display:block;padding-block:9px}
-  .logo{display:block;text-align:start;font-size:1rem;margin-bottom:4px}
+  .logo{display:inline-flex;align-items:center;gap:8px;text-align:start;font-size:1rem;margin-bottom:4px}
+  .wordmark{font-size:1.35rem}
   .nav{display:flex;width:100%;flex:none;min-width:0;justify-content:flex-start;gap:16px;overflow-x:auto}
   .nav a{font-size:.86rem;padding-block:2px}
   .sec{scroll-margin-top:96px}
 }
+
+/* header mark on small screens */
+@media (max-width:520px){.logo-mark{width:34px;height:34px}}
